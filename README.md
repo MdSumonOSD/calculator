@@ -1,2 +1,2 @@
-# AUTH-UI-WITH-HTML-CSS
-ITS A LEARNNING PROGECT
+# Calculator
+html css project
